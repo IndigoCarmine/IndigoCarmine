@@ -9,7 +9,7 @@ I work on molecular assembly (supramolecular) chemistry, and I build my own apps
 
 # 最近の作業 / Recent work
 
-## 1. 集合体の熱力学を解析し、図にする / Analysing assembly thermodynamics and making figures
+## 1. 集合体の熱力学を解析する / Analysing assembly thermodynamics and making figures
 
 <table>
 <tr>
